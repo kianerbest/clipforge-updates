@@ -1,5 +1,15 @@
 [
  {
+  "version": "2.18.3",
+  "date": "2026-12-18",
+  "notes": "Fixes the Install button in Tools > Updates doing nothing after you click OK.",
+  "file": "clipforge-app-2.18.3.zip",
+  "sha256": "3d7622fbae4e8652c1291ea662046f87212916265e6208124d30de512f7299a9",
+  "size": 3997636,
+  "package": 1,
+  "prerelease": false
+ },
+ {
   "version": "2.18.2",
   "date": "2026-12-18",
   "notes": "Fixes the editor on 4K / high-scaling screens (150-200%): the track names, volume sliders and lanes now line up and every track (Mic too) fits.",
