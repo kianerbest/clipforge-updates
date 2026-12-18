@@ -1,0 +1,12 @@
+[
+ {
+  "version": "2.18",
+  "date": "2026-12-18",
+  "notes": "The first version with built-in updates.\n- New: Tools > Updates… installs newer versions and lets you go back to an older one if something breaks. Your settings, clips and edits stay as they are.\n- The app tells you when a new version is out (you can switch that off in the Updates window).\n- Settings from a newer version are kept if you go back to an older one.",
+  "file": "clipforge-app-2.18.zip",
+  "sha256": "737c2a0ad0c12adfcc4c4c1a12183ffcfdee4720e750b356626fff1f106c821b",
+  "size": 3996867,
+  "package": 1,
+  "prerelease": false
+ }
+]
