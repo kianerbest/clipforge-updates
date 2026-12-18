@@ -1,5 +1,15 @@
 [
  {
+  "version": "2.20",
+  "date": "2026-12-18",
+  "notes": "New: per-app sound tracks, like Medal. In Clip settings > Sound, each track can record one app: Chat = Discord and Game = everything except Discord are set up for you, so Discord voice gets its own track without any audio rerouting (Windows 10 2004 or Windows 11). An app that isn't open yet is picked up when it starts.\n- New: Tools > Find duplicate clips\u2026",
+  "file": "clipforge-app-2.20.zip",
+  "sha256": "45b780bcb702be3a76d69be8c646cf24573c4738fa87ebc0f136c1ba48c20efa",
+  "size": 4013478,
+  "package": 1,
+  "prerelease": false
+ },
+ {
   "version": "2.18.3",
   "date": "2026-12-18",
   "notes": "Fixes the Install button in Tools > Updates doing nothing after you click OK.",
@@ -22,7 +32,7 @@
  {
   "version": "2.18",
   "date": "2026-12-18",
-  "notes": "The first version with built-in updates.\n- New: Tools > Updates… installs newer versions and lets you go back to an older one if something breaks. Your settings, clips and edits stay as they are.\n- The app tells you when a new version is out (you can switch that off in the Updates window).\n- Settings from a newer version are kept if you go back to an older one.",
+  "notes": "The first version with built-in updates.\n- New: Tools > Updates\u2026 installs newer versions and lets you go back to an older one if something breaks. Your settings, clips and edits stay as they are.\n- The app tells you when a new version is out (you can switch that off in the Updates window).\n- Settings from a newer version are kept if you go back to an older one.",
   "file": "clipforge-app-2.18.zip",
   "sha256": "737c2a0ad0c12adfcc4c4c1a12183ffcfdee4720e750b356626fff1f106c821b",
   "size": 3996867,
