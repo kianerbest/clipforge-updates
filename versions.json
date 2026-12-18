@@ -1,5 +1,15 @@
 [
  {
+  "version": "2.18.2",
+  "date": "2026-12-18",
+  "notes": "Fixes the editor on 4K / high-scaling screens (150-200%): the track names, volume sliders and lanes now line up and every track (Mic too) fits.",
+  "file": "clipforge-app-2.18.2.zip",
+  "sha256": "6cf0a0b24e0d5ed7e5a207df195a67653b6263a48593ef8a7506ee68fbd06d73",
+  "size": 3997606,
+  "package": 1,
+  "prerelease": false
+ },
+ {
   "version": "2.18",
   "date": "2026-12-18",
   "notes": "The first version with built-in updates.\n- New: Tools > Updates… installs newer versions and lets you go back to an older one if something breaks. Your settings, clips and edits stay as they are.\n- The app tells you when a new version is out (you can switch that off in the Updates window).\n- Settings from a newer version are kept if you go back to an older one.",
