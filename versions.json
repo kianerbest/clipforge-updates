@@ -1,5 +1,15 @@
 [
  {
+  "version": "2.24",
+  "date": "2026-12-19",
+  "notes": "Remove words from video clips without touching the video, reset clips in one click, and save audio with the tracks kept apart.\n- Clip editor: Edit by text (Shift+T). Select words and press Delete to silence or bleep them on that person's track only. The video and the other tracks stay the same.\n- Right-click a clip > Reset to original (undo all edits), with Undo. Also a reset button in the editor.\n- Save audio only: \"One file, tracks kept apart\" keeps Game, Chat, Mic as separate tracks in one M4A.",
+  "file": "clipforge-app-2.24.zip",
+  "sha256": "0061ac83e4c9a8bc09e3f52e45fcb02ff7130c2b569793530a6d7037824e8810",
+  "size": 4050838,
+  "package": 1,
+  "prerelease": false
+ },
+ {
   "version": "2.23",
   "date": "2026-12-19",
   "notes": "Patch notes now pop up after every update.\n- A \"What's new\" window opens by itself the first time Clipforge starts after an update, with everything that was added, changed, fixed or removed. Skipped versions are shown too.\n- Read them any time: Tools > Help and extras > Patch notes (what's new)\u2026",
