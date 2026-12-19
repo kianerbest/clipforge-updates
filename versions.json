@@ -1,5 +1,15 @@
 [
  {
+  "version": "2.25",
+  "date": "2026-12-19",
+  "notes": "Single words on the audio editor's timeline.\n- The captions lane splits every line into its words, with one row per speaker, so lines no longer pile up.\n- Right-click a word to play, cut, bleep or silence just that word (or put it back).",
+  "file": "clipforge-app-2.25.zip",
+  "sha256": "c9f41486e0229be10f09fcf3aa067ac3346cb8c5f52f3d0c4a6929bf37e48d7b",
+  "size": 4053213,
+  "package": 1,
+  "prerelease": false
+ },
+ {
   "version": "2.24",
   "date": "2026-12-19",
   "notes": "Remove words from video clips without touching the video, reset clips in one click, and save audio with the tracks kept apart.\n- Clip editor: Edit by text (Shift+T). Select words and press Delete to silence or bleep them on that person's track only. The video and the other tracks stay the same.\n- Right-click a clip > Reset to original (undo all edits), with Undo. Also a reset button in the editor.\n- Save audio only: \"One file, tracks kept apart\" keeps Game, Chat, Mic as separate tracks in one M4A.",
