@@ -1,5 +1,15 @@
 [
  {
+  "version": "2.26",
+  "date": "2026-12-19",
+  "notes": "A Words row in the video clip editor's timeline.\n- What was said, word by word, one row per person, right under the video.\n- Right-click a word to silence or bleep it on that person's track only (the video stays the same), or cut it out.\n- Click \"Words\" on the left to fold the row away when you don't need it.",
+  "file": "clipforge-app-2.26.zip",
+  "sha256": "97c763eb89cab062c68189cf0263a3edac5af9c16e5a0fc13ff1e398b574045e",
+  "size": 4056909,
+  "package": 1,
+  "prerelease": false
+ },
+ {
   "version": "2.25",
   "date": "2026-12-19",
   "notes": "Single words on the audio editor's timeline.\n- The captions lane splits every line into its words, with one row per speaker, so lines no longer pile up.\n- Right-click a word to play, cut, bleep or silence just that word (or put it back).",
