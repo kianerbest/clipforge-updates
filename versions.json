@@ -1,5 +1,15 @@
 [
  {
+  "version": "2.41",
+  "date": "2026-12-23",
+  "notes": "Clipforge in your colours: 15 themes, your own ones, and a new icon.\n- Settings has a new page, Look. Your windows change while you choose; Cancel puts everything back.\n- 15 ready-made themes, dark and light. Until you pick one, Clipforge keeps the look you know.\n- Make your own theme from two or three colours, or paste one from a friend.\n- Clip cards in three sizes, your own order for the list on the left, colours for collections and sound tracks, and six fonts.\n- A new icon that follows the ready-made theme you use.",
+  "file": "clipforge-app-2.41.zip",
+  "sha256": "0d7671aa90bbdd16ef4c981fea7c1a863ea43d3739b28dee4ef222a5b0507703",
+  "size": 4240582,
+  "package": 1,
+  "prerelease": false
+ },
+ {
   "version": "2.39",
   "date": "2026-12-23",
   "notes": "Smooth clips, a new layout, and a safer app. This has everything since 2.26; the What's new window lists it all.\n- Clips are smooth again with the keys or the webcam drawn in. Before, many pictures in them were repeats.\n- A clip ends at the moment you press the shortcut and is less than 1 second longer than you asked for.\n- Recording runs on its own, so it goes on when the window freezes or crashes.\n- New layout: one list on the left for clips, screenshots, audio, exports and collections, and a much bigger video in the editor.\n- The editor has icons with small cards instead of the panel on the right, and one Export button.\n- Names, stars, edits and captions are kept in one place, with a backup every day.\n- If an update doesn't start properly, the version you had comes back by itself.",
